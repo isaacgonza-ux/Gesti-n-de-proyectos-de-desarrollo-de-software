@@ -6,7 +6,7 @@ Plataforma que automatiza la estimación de costos, tiempos y ganancias de un fr
 
 > **Nota:** el código fuente se encuentra en un repositorio privado. Este documento describe el diseño, la arquitectura y las funcionalidades del sistema, con demos en GIF de cada módulo.
 
-**Demo en vivo:** [agrega aquí el enlace si está disponible]
+**Demo en vivo:** [agrega aquí el enlace si está disponible] de momento no hay, los créditos de AWS  se agotaron
 📬 **Contacto:**  isaac12625@gmail.com · www.linkedin.com/in/isaac-gonzález-564b83236
 
 ---
