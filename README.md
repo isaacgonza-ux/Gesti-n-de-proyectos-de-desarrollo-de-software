@@ -115,8 +115,8 @@ Estados de proyecto: Sin empezar, En documentación, En desarrollo, En fase de p
 
 Ganancia: ingreso − gasto total − impuestos, con distinción entre ganancia estimada y real, y clasificación en Ganancia, Equilibrio o Pérdida.
 
- IA: la IA solo propone desglose de tareas y valores O, M, P; los cálculos finales los ejecuta Spring Boot de forma determinista. Las respuestas del LLM deben cumplir formato JSON estructurado, con reintentos y validación por esquema.
- <img width="1200" height="675" alt="hist-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/fa4ffc25-0298-4501-9927-32a637f7302a" />
+ IA: la IA solo propone desglose de tareas y valores O, M, P y convierte apuntes de requerimientos en historias de usuario. Los cálculos finales los ejecuta Spring Boot de forma determinista. Las respuestas del LLM deben cumplir formato JSON estructurado, con reintentos y validación por esquema.
+ <img width="1200" height="675" alt="hist-ezgif com-video-to-gif-converter" src="./hist-ezgif.com-video-to-gif-converter.gif" />
 
 
  Text-to-SQL: validación sintáctica con AST, solo consultas SELECT, verificación de tablas y columnas contra el diccionario de datos, ejecución de EXPLAIN en réplica de solo lectura y evaluación automatizada contra un Golden Dataset.
