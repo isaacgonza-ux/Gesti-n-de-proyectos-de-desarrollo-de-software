@@ -87,7 +87,7 @@ Monitoreo: Prometheus, Grafana, Actuator
 
 Despliegue: AWS (CloudFront, S3, ALB, ECS Fargate, RDS, ElastiCache, ECR, NAT Gateway), GitHub Actions, CodePipeline, CodeDeploy, CloudWatch.
 
-# Componentes clave del backend:
+# Información importante
 
 
 Backend principal con Spring Web, JPA/Hibernate, validación JSR-380 y Spring AI para integración con Gemini.
@@ -99,13 +99,12 @@ Autenticación con JWT y autorización basada en roles (RBAC).
 
 Contraseñas almacenadas como hash con salt.
 
-Rate limiting progresivo basado en score de riesgo (monitoreo, throttling, CAPTCHA, bloqueo).
+Rate limiting progresivo basado en score de riesgo (throttling.
 
 Auditoría de acciones críticas sobre la base de datos.
 
-Privacidad en el uso de IA: anonimización de datos sensibles antes de enviar al proveedor, límites de tokens y caché de respuestas.
 
-Plan de pruebas que cubre pruebas unitarias (JUnit 5 + Mockito), integración (Testcontainers), rendimiento, usabilidad, seguridad (OWASP Top 10) y end-to-end.
+Plan de pruebas que cubre pruebas unitarias (JUnit 5 + Mockito)
 
 Casos de prueba documentados para módulos de autenticación, PERT, servicios, proyectos, colaboradores, gastos, usuarios y JWT.
 
@@ -117,6 +116,8 @@ Estados de proyecto: Sin empezar, En documentación, En desarrollo, En fase de p
 Ganancia: ingreso − gasto total − impuestos, con distinción entre ganancia estimada y real, y clasificación en Ganancia, Equilibrio o Pérdida.
 
  IA: la IA solo propone desglose de tareas y valores O, M, P; los cálculos finales los ejecuta Spring Boot de forma determinista. Las respuestas del LLM deben cumplir formato JSON estructurado, con reintentos y validación por esquema.
+ <img width="1200" height="675" alt="hist-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/fa4ffc25-0298-4501-9927-32a637f7302a" />
+
 
  Text-to-SQL: validación sintáctica con AST, solo consultas SELECT, verificación de tablas y columnas contra el diccionario de datos, ejecución de EXPLAIN en réplica de solo lectura y evaluación automatizada contra un Golden Dataset.
 
